@@ -1,6 +1,5 @@
 - 👋 Hi, I’m ZiJQingC. Email: zijqingc@163.com
 - 👀 I am a phD studying in SJTU.
-- 🌱 It is quite obvious that when you are truly learning something, you can not just focus on the theory or the skills,
-      these two should be taken into full consideation at the very same time.
+- 🌱 An explorer of both mind and body: immersed in literature, art, photography, psychology, sociology, and linguistics. I write novels, critique films, swim, and run. Let's shake up the world together!
 
 
